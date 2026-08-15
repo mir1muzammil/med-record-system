@@ -1,0 +1,88 @@
+/* 1. Main Sidebar Background: Seagreen */
+    .main-sidebar, .left-side {
+        background-color: seagreen !important; /* Seagreen: #2e8b57 */
+    }
+
+    /* 2. Default Link Color (Text/Icon): White */
+    .sidebar-menu li > a {
+        color: #fff !important; 
+    }
+
+    /* 3. Menu Header: Light Gray Text on Seagreen Background */
+    .sidebar-menu > li.header {
+        color: #d1d8df !important; 
+        background: seagreen !important;
+    }
+    
+    /* 4. **HOVER STATE (Updated for better visibility)** */
+    .sidebar-menu li > a:hover {
+        color: #fff !important; /* Keep text white */
+        background: #46a049 !important; /* A noticeable, slightly brighter shade of green */
+    }
+    
+    /* 5. **ACTIVE STATE (Updated for clear distinction)** */
+    .sidebar-menu li.active > a {
+        color: #fff !important; /* White text on active background */
+        background: #3c8dbc !important; /* Use the AdminLTE primary blue for strong contrast */
+        border-left-color: #f39c12; /* Optional: Use a gold/orange accent line */
+    }
+
+    /* Keep all other custom styles for consistency */
+
+    /* User panel text color */
+    .user-panel > .pull-left.info > p,
+    .user-panel > .pull-left.info > a {
+        color: #fff !important; 
+    }
+
+    /* Search form input and button styling */
+    .sidebar-form input[type="text"] {
+        background-color: #357672 !important; 
+        color: #fff !important; 
+    }
+
+    .sidebar-form .btn {
+        background-color: #20b2aa !important; 
+        color: #fff !important; 
+    }
+        /* --- UPDATED BUTTON STYLES FOR PLAYFUL THEME --- */
+
+.btn-modal {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* Primary Action: Update/Edit (Warm Orange) */
+.btn-modal-primary {
+    background-color: #FF8C00; /* Dark Orange */
+    color: white;
+}
+
+.btn-modal-primary:hover {
+    background-color: #E07B00; /* Slightly darker orange */
+}
+
+/* Success Action: Add (Cheerful Cyan/Teal) */
+.btn-modal-success {
+    background-color: #00CED1; /* Dark Turquoise */
+    color: white;
+}
+
+.btn-modal-success:hover {
+    background-color: #00B0B3; /* Slightly darker cyan */
+}
+
+/* Secondary Action: Cancel (Neutral Gray) */
+.btn-modal-secondary {
+    background-color: #A9A9A9; /* Dark Gray */
+    color: white;
+}
+
+.btn-modal-secondary:hover {
+    background-color: #909090; /* Slightly darker gray */
+}
+
+/* ----------------------------------------------- */
